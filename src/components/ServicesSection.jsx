@@ -10,37 +10,40 @@ import {
 const services = [
   {
     id: 1,
-    title: "PCAP Upload & Analysis",
+    title: "PCAP Upload & AI Analysis",
     description:
-      "Easily upload your .pcap files and let our AI-powered engine analyze network traffic instantly.",
+      "Securely upload your .pcap files and let Cyber Vision AI intelligently analyze network traffic in real-time.",
     icon: <UploadCloud className="w-12 h-12 text-blue-500" />,
   },
   {
     id: 2,
-    title: "Anomaly Detection",
+    title: "Advanced Anomaly Detection",
     description:
-      "Identify suspicious traffic, brute-force attempts, and port scans with high accuracy.",
+      "Detect suspicious traffic patterns, brute-force attacks, port scans, and unusual behaviors with high precision.",
     icon: <SearchCheck className="w-12 h-12 text-green-500" />,
   },
   {
     id: 3,
-    title: "Detailed Reports",
+    title: "Comprehensive Visual Reports",
     description:
-      "Get in-depth reports including traffic statistics, visual charts, and security insights.",
+      "Generate detailed reports with traffic statistics, interactive charts, and actionable cybersecurity insights.",
     icon: <FileBarChart2 className="w-12 h-12 text-purple-500" />,
   },
   {
     id: 4,
-    title: "Secure Insights",
+    title: "Actionable Security Intelligence",
     description:
-      "Empower IT teams and security experts with actionable intelligence for better decision making.",
+      "Empower IT teams and security professionals with data-driven intelligence for smarter decision-making.",
     icon: <ShieldCheck className="w-12 h-12 text-yellow-500" />,
   },
 ];
 
 export default function ServicesSection() {
   return (
-    <section className="relative bg-gray-900 text-white py-20 px-6 md:px-12" id="services">
+    <section
+      className="relative bg-gray-900 text-white py-20 px-6 md:px-12"
+      id="services"
+    >
       <div className="max-w-7xl mx-auto text-center">
         {/* Heading */}
         <motion.h2
@@ -60,8 +63,9 @@ export default function ServicesSection() {
           viewport={{ once: true }}
           className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-12"
         >
-          PcapVision provides a complete suite of tools to help you analyze,
-          detect, and understand your network traffic with ease and confidence.
+          Cyber Vision AI delivers a powerful suite of AI-driven cybersecurity
+          tools designed to analyze, detect, and secure your network traffic
+          with speed, accuracy, and confidence.
         </motion.p>
 
         {/* Services Grid */}

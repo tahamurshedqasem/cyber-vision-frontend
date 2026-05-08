@@ -4,14 +4,17 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "../context/AuthContext";
+
 export default function SignUpPage() {
   const router = useRouter();
-const { login } = useAuth();
+  const { login } = useAuth();
+
   const [form, setForm] = useState({
     name: "",
     email: "",
     password: "",
   });
+
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -40,11 +43,9 @@ const { login } = useAuth();
 
       const data = await res.json();
 
-      // ✅ حفظ التوكن في localStorage
       localStorage.setItem("token", data.token);
       login(data.token);
 
-      // ✅ إعادة التوجيه للداشبورد مباشرة
       router.push("/dashboard");
     } catch (err) {
       setError(err.message);
@@ -63,11 +64,14 @@ const { login } = useAuth();
       >
         {/* Title */}
         <h2 className="text-3xl font-bold text-center text-blue-400 mb-6">
-          Create Account
+          Join Cyber Vision AI
         </h2>
+
         <p className="text-gray-400 text-center mb-8">
-          Join <span className="text-white font-semibold">PcapVision</span> and
-          start analyzing your network traffic with AI.
+          Create your{" "}
+          <span className="text-white font-semibold">Cyber Vision AI</span>{" "}
+          account and start analyzing network traffic with intelligent
+          AI-powered security insights.
         </p>
 
         {/* Form */}
@@ -120,7 +124,7 @@ const { login } = useAuth();
             disabled={loading}
             className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-all shadow-lg"
           >
-            {loading ? "Signing Up..." : "Sign Up"}
+            {loading ? "Creating Account..." : "Sign Up"}
           </button>
         </form>
 

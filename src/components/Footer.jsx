@@ -15,11 +15,12 @@ export default function Footer() {
           viewport={{ once: true }}
         >
           <h3 className="text-2xl font-extrabold text-blue-400 mb-4">
-            PcapVision
+            Cyber Vision AI
           </h3>
           <p className="text-gray-400 leading-relaxed">
-            AI-powered platform to analyze PCAP files, detect anomalies, and
-            generate actionable security insights.
+            Cyber Vision AI is an advanced AI-powered platform designed to
+            analyze PCAP files, detect network anomalies, and deliver actionable
+            cybersecurity insights through intelligent automation.
           </p>
         </motion.div>
 
@@ -34,7 +35,7 @@ export default function Footer() {
           <ul className="space-y-3">
             <li>
               <Link
-                href="/overview"
+                href="/#overview"
                 className="hover:text-blue-400 transition-colors"
               >
                 Overview
@@ -42,7 +43,7 @@ export default function Footer() {
             </li>
             <li>
               <Link
-                href="/services"
+                href="/#services"
                 className="hover:text-blue-400 transition-colors"
               >
                 Services
@@ -50,7 +51,7 @@ export default function Footer() {
             </li>
             <li>
               <Link
-                href="/about"
+                href="/#about"
                 className="hover:text-blue-400 transition-colors"
               >
                 About
@@ -110,7 +111,7 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500 text-sm">
-        © {new Date().getFullYear()} PcapVision. All rights reserved.
+        © {new Date().getFullYear()} Cyber Vision AI. All rights reserved.
       </div>
     </footer>
   );

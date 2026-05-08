@@ -3,7 +3,10 @@ import { motion } from "framer-motion";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="relative bg-gray-50 text-gray-900 py-20 px-6 md:px-12">
+    <section
+      id="about"
+      className="relative bg-gray-50 text-gray-900 py-20 px-6 md:px-12"
+    >
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* Left Side - Text */}
         <motion.div
@@ -13,19 +16,22 @@ export default function AboutSection() {
           viewport={{ once: true }}
         >
           <h2 className="text-3xl md:text-5xl font-extrabold mb-6">
-            About <span className="text-blue-600">PcapVision</span>
+            About <span className="text-blue-600">Cyber Vision AI</span>
           </h2>
+
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            PcapVision is an AI-powered platform that helps you analyze network
-            traffic data stored in <code>.pcap</code> files. Using advanced
-            machine learning algorithms, it identifies communication patterns,
-            detects suspicious activities, and generates comprehensive reports
-            with visual insights.
+            Cyber Vision AI is an advanced AI-powered platform designed to
+            analyze network traffic data stored in <code>.pcap</code> files.
+            Using intelligent machine learning algorithms, it identifies
+            communication patterns, detects suspicious activities, and generates
+            detailed reports with powerful visual insights.
           </p>
+
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
             Whether you're a cybersecurity professional, a student, or an IT
-            administrator, PcapVision provides the tools you need to understand
-            your network and make informed security decisions.
+            administrator, Cyber Vision AI provides the tools you need to
+            monitor, analyze, and secure your network infrastructure with
+            confidence.
           </p>
 
           {/* Stats */}
@@ -51,7 +57,7 @@ export default function AboutSection() {
         >
           <img
             src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=80"
-            alt="About PcapVision"
+            alt="About Cyber Vision AI"
             className="rounded-2xl shadow-lg border border-gray-200"
           />
         </motion.div>

@@ -6,23 +6,25 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 const slides = [
   {
     id: 1,
-    title: "Analyze Your Network Traffic",
-    subtitle: "Upload .pcap files and uncover hidden patterns instantly.",
+    title: "Cyber Vision AI",
+    subtitle:
+      "Advanced AI-powered network traffic analysis for smarter cybersecurity decisions.",
     image:
       "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80",
   },
   {
     id: 2,
-    title: "Detect Anomalies & Threats",
+    title: "Detect Threats Before They Strike",
     subtitle:
-      "AI-powered detection for port scanning, brute-force attacks, and more.",
+      "Identify port scanning, brute-force attacks, and anomalies using intelligent machine learning.",
     image:
       "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80",
   },
   {
     id: 3,
-    title: "Generate Security Reports",
-    subtitle: "Visualize traffic with charts, stats, and detailed insights.",
+    title: "Visualize. Analyze. Secure.",
+    subtitle:
+      "Generate professional security reports with charts, statistics, and actionable insights.",
     image:
       "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80",
   },
@@ -31,7 +33,6 @@ const slides = [
 export default function HeroSection() {
   const [current, setCurrent] = useState(0);
 
-  // Auto-slide every 5s
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrent((prev) => (prev + 1) % slides.length);
@@ -60,8 +61,9 @@ export default function HeroSection() {
             alt={slides[current].title}
             className="w-full h-full object-cover"
           />
+
           {/* Overlay */}
-          <div className="absolute inset-0 bg-black/60"></div>
+          <div className="absolute inset-0 bg-black/70"></div>
 
           {/* Content */}
           <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white px-6">
@@ -73,22 +75,24 @@ export default function HeroSection() {
             >
               {slides[current].title}
             </motion.h1>
+
             <motion.p
               initial={{ y: 40, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.4 }}
-              className="text-lg md:text-2xl mb-6 max-w-2xl"
+              className="text-lg md:text-2xl mb-6 max-w-2xl text-gray-200"
             >
               {slides[current].subtitle}
             </motion.p>
+
             <motion.a
-              href="/upload"
+              href="/dashboard"
               initial={{ y: 40, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.6 }}
-              className="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition-all shadow-lg"
+              className="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-lg font-semibold transition-all shadow-lg"
             >
-              Get Started
+              Launch Cyber Vision AI
             </motion.a>
           </div>
         </motion.div>
@@ -101,6 +105,7 @@ export default function HeroSection() {
       >
         <ChevronLeft size={28} />
       </button>
+
       <button
         onClick={nextSlide}
         className="absolute top-1/2 right-6 -translate-y-1/2 bg-black/40 hover:bg-black/60 p-3 rounded-full text-white"

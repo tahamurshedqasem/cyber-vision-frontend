@@ -7,28 +7,31 @@ const features = [
     id: 1,
     title: "AI-Powered Analysis",
     description:
-      "Upload your .pcap files and let our machine learning models analyze traffic automatically.",
+      "Upload your .pcap files and let Cyber Vision AI intelligently analyze network traffic in seconds.",
     icon: <Activity className="w-10 h-10 text-blue-500" />,
   },
   {
     id: 2,
-    title: "Threat Detection",
+    title: "Advanced Threat Detection",
     description:
-      "Detect anomalies such as port scanning, brute-force attempts, and suspicious behaviors.",
+      "Identify anomalies such as port scanning, brute-force attacks, and suspicious behaviors with high accuracy.",
     icon: <Shield className="w-10 h-10 text-green-500" />,
   },
   {
     id: 3,
-    title: "Visual Reports",
+    title: "Interactive Visual Reports",
     description:
-      "Get detailed reports with charts, graphs, and statistics to understand your network.",
+      "Generate detailed reports with charts, graphs, and statistics to clearly understand your network activity.",
     icon: <BarChart3 className="w-10 h-10 text-purple-500" />,
   },
 ];
 
 export default function OverviewSection() {
   return (
-    <section className="relative bg-gray-900 text-white py-20 px-6 md:px-12" id="overview">
+    <section
+      className="relative bg-gray-900 text-white py-20 px-6 md:px-12"
+      id="overview"
+    >
       <div className="max-w-7xl mx-auto text-center">
         {/* Heading */}
         <motion.h2
@@ -38,7 +41,7 @@ export default function OverviewSection() {
           viewport={{ once: true }}
           className="text-3xl md:text-5xl font-extrabold mb-6"
         >
-          Why Choose <span className="text-blue-400">PcapVision</span>?
+          Why Choose <span className="text-blue-400">Cyber Vision AI</span>?
         </motion.h2>
 
         <motion.p
@@ -48,9 +51,9 @@ export default function OverviewSection() {
           viewport={{ once: true }}
           className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-12"
         >
-          Our platform simplifies network traffic analysis by combining
-          artificial intelligence, anomaly detection, and clear visual reports —
-          helping you make faster and smarter security decisions.
+          Cyber Vision AI simplifies network traffic analysis by combining
+          artificial intelligence, real-time anomaly detection, and powerful
+          visual reports — enabling faster, smarter, and more secure decisions.
         </motion.p>
 
         {/* Features Grid */}
